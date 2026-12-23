@@ -64,7 +64,7 @@
 <section class="hero-background px-4 py-16 text-center border-b border-gray-800">
   <h1 class="text-4xl md:text-6xl font-bold vexlands-gradient-text">VexLands Privacy Policy</h1>
   <div class="mt-4 text-badlands-sand font-semibold">
-    Last Updated: May 2026
+    Last Updated: December 2026
   </div>
 </section>
 
@@ -77,25 +77,29 @@
       <p>When you join or interact with our Minecraft servers, we may collect the following data:</p>
       <ul class="list-disc ml-6 mt-3 text-gray-300 space-y-1">
         <li>Minecraft username(s)</li>
-        <li>IP address</li>
+        <li>User IDs (such as your Minecraft UUID)</li>
+        <li>IP address (only while you are actively connected, or if you are banned; see below)</li>
         <li>Gameplay data (such as blocks placed/broken, homes, actions, and interactions)</li>
         <li>Playtime and server activity</li>
         <li>Moderation-related logs</li>
         <li>Discord IDs (if linked)</li>
+        <li>Ranks and permissions, including purchased ranks</li>
+        <li>Digital currency data (balances, earnings, spending, and transactions)</li>
         <li>Payments handled by Tebex (we do not store payment data)</li>
       </ul>
+      <p class="mt-3 text-gray-300"><strong>IP addresses:</strong> We store your IP address only while you are actively connected to our servers. It is removed when you disconnect, unless you are banned. If you are banned, we keep your IP address to enforce the ban across our network.</p>
     </section>
-
-    <!-- rest unchanged -->
 
     <section class="bg-gray-900 p-6 md:p-8 rounded-2xl border border-gray-800 border-l-4 border-l-badlands-red badlands-shadow">
       <h2 class="text-xl font-semibold mb-3 text-badlands-orange">2. Purpose of Data Collection</h2>
       <p>We collect and store this data for the following purposes:</p>
       <ul class="list-disc ml-6 mt-3 text-gray-300 space-y-1">
-        <li>Enforcing server rules and issuing bans when necessary</li>
+        <li>Enforcing server rules and issuing bans when necessary (including using banned players' IP addresses to enforce bans across our network)</li>
         <li>Investigating griefing, abuse, or other rule violations</li>
         <li>Maintaining server functionality and performance</li>
         <li>Providing a safe and fair gameplay environment</li>
+        <li>Managing ranks and delivering purchases</li>
+        <li>Tracking digital currency and investigating exploits or abuse of it</li>
       </ul>
     </section>
 
@@ -104,25 +108,25 @@
       <p>We may share collected data with the following parties:</p>
       <ul class="list-disc ml-6 mt-3 text-gray-300 space-y-1">
         <li><strong>Spark</strong> (performance monitoring and analytics)</li>
-        <li><strong>The Minecraft Idiots (mcidiots)</strong>, our partner server, including:
+        <li><strong>LuckPerms</strong> (permissions web editor). When staff open the editor, permissions data is uploaded to LuckPerms' web services, which may include:
           <ul class="list-disc ml-6">
-            <li>Username</li>
-            <li>IP address</li>
-            <li>Block and gameplay data</li>
-            <li>Playtime</li>
+            <li>Usernames and user IDs (UUIDs)</li>
+            <li>Ranks and groups, including purchased ranks and any expiry dates</li>
+            <li>Permissions and related rank settings (such as prefixes and suffixes)</li>
           </ul>
         </li>
       </ul>
-      <p class="mt-3 text-gray-300">Note: mcidiots is hosted by a third-party provider (Shockbyte). Their infrastructure and support team may have access to data in accordance with their own privacy policies.</p>
     </section>
 
     <section class="bg-gray-900 p-6 md:p-8 rounded-2xl border border-gray-800 border-l-4 border-l-badlands-orange badlands-shadow">
       <h2 class="text-xl font-semibold mb-3 text-badlands-orange">4. Data Visibility</h2>
-      <p>All collected data may be accessible to authorized staff members, including moderators, administrators, and owners of both VexLands and mcidiots.</p>
+      <p>All collected data may be accessible to authorized staff members, including moderators, administrators, and owners of VexLands.</p>
       <p class="mt-3 text-gray-300">This includes (but is not limited to):</p>
       <ul class="list-disc ml-6 mt-3 text-gray-300 space-y-1">
-        <li>IP addresses</li>
-        <li>Usernames</li>
+        <li>IP addresses of connected or banned players</li>
+        <li>Usernames and user IDs</li>
+        <li>Ranks and purchased ranks</li>
+        <li>Digital currency balances and transactions</li>
         <li>Blocks placed or broken</li>
         <li>Homes and locations</li>
         <li>All in-game actions and logs</li>
@@ -133,7 +137,7 @@
     <section class="bg-gray-900 p-6 md:p-8 rounded-2xl border border-gray-800 border-l-4 border-l-badlands-red badlands-shadow">
       <h2 class="text-xl font-semibold mb-3 text-badlands-orange">5. Data Storage</h2>
       <p>All data is stored in a private Discord server and related systems controlled by VexLands.</p>
-      <p class="mt-3 text-gray-300">We retain logs indefinitely unless a removal request is made.</p>
+      <p class="mt-3 text-gray-300">We retain logs indefinitely unless a removal request is made. This does not apply to IP addresses, which are kept only as described in Section 1.</p>
     </section>
 
     <section class="bg-gray-900 p-6 md:p-8 rounded-2xl border border-gray-800 border-l-4 border-l-badlands-clay badlands-shadow">
@@ -144,6 +148,7 @@
         <li>We <strong>always retain logs from the most recent 30 days</strong> for moderation purposes</li>
         <li>These recent logs <strong>cannot be deleted under any circumstances</strong></li>
         <li>Older logs may be deleted upon request, at our discretion</li>
+        <li>IP addresses of banned players are kept while the ban is active, to enforce it</li>
       </ul>
     </section>
 
@@ -163,7 +168,8 @@
       <p>Our network relies on third-party services which may process or store data independently, including but not limited to:</p>
       <ul class="list-disc ml-6 mt-3 text-gray-300 space-y-1">
         <li>Spark</li>
-        <li>Shockbyte (via mcidiots)</li>
+        <li>LuckPerms</li>
+        <li>Tebex</li>
         <li>Discord</li>
       </ul>
       <p class="mt-3 text-gray-300">By using our services, you acknowledge that these third parties may handle your data under their own privacy policies.</p>
